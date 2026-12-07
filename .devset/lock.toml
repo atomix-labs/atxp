@@ -23,21 +23,21 @@ path = "profiles"
 
 [[profiles]]
 name = "mise"
-digest = "5f35eeb235a92af1d548ae0b46847ef02d0b79be82e498a6ad5ad702965c59b6"
+digest = "efe847180456b0ec5a0f109456759029fc26bc3c7c3b3a276de57474b8b9f199"
 
 [profiles.source]
 path = "profiles"
 
 [[profiles]]
 name = "just"
-digest = "7b3687051e2c7037f0a19201d20e343d995e51114cc5bea4843fa34fd762f703"
+digest = "9749bbc66ec09272a93a62b594962ef644777a948c939e12bc9c4c29e201aedf"
 
 [profiles.source]
 path = "profiles"
 
 [[profiles]]
 name = "setup"
-digest = "e27d112625605930681215e36476c685f60669f01aa38ad31249e8da750f803f"
+digest = "db354035a86802bb0d5facd6a4fed425e7533a6c145c8e231332f9a3f04120ef"
 
 [profiles.source]
 path = "profiles"
@@ -51,7 +51,7 @@ path = "profiles"
 
 [[profiles]]
 name = "github-ci"
-digest = "85767ea6d24fe23af33779a69ff6cbd95cd39b72c1ae6b6c50948f086f4d6014"
+digest = "1fbb4711f1a6e26dcdc041c50ddd5d2a83eb8923513ee29052ac3b7097472328"
 
 [profiles.source]
 path = "profiles"
@@ -69,7 +69,7 @@ path = "profiles"
 
 [[profiles]]
 name = "github-bump"
-digest = "b2a88f4df29d78d30f040cf50d899f13e145906d9f64b007925b8f798244e45f"
+digest = "5ca4b6d8a8c61ec679e98a7bd3f6cd1be3b4297eb8f6c876dfe842d5672f06cf"
 
 [profiles.source]
 path = "profiles"
@@ -93,7 +93,7 @@ path = "profiles"
 
 [[profiles]]
 name = "git-commits"
-digest = "f65b004d4e5e81eb41a9c24e456bef24584eca2ed5eed6f8a7f3028a9f36b380"
+digest = "6cdbb07f0948cabc5689a50325a432b15caac2555c0aaa40e7a19f1c14d141fe"
 
 [profiles.source]
 path = "profiles"
@@ -113,7 +113,7 @@ breaking-changes = ["target"]
 
 [[profiles]]
 name = "spelling"
-digest = "172e999cb3e525669e536963dde38ed2632c29e3b4813d064967595f0e670e22"
+digest = "31ab18deab626ea81372cfc0bddd80224570d5d2e75ab1d3df5b79e135f77fd2"
 
 [profiles.source]
 path = "profiles"
@@ -132,14 +132,14 @@ schemas = ["devset-collection/schemas"]
 
 [[profiles]]
 name = "dprint"
-digest = "8c85d7ab6242a0d2aff16010af192ee1cc01323147c4b2622eb3f77ae5c9e6b2"
+digest = "1bb92c38b9e7f3ab0cb39eff2a680c0aef2feb90fc10a8ab800c68483fdd6e48"
 
 [profiles.source]
 path = "profiles"
 
 [[profiles]]
 name = "markdown"
-digest = "75442bf10ec9c3f3dcd3e9e15d427f2fc9fecfc42375fc08ce3346969b617b6e"
+digest = "cb2fe6122062bfe48a9433c4527d76d939afc9d2e64b917c4faa89a25341984f"
 
 [profiles.source]
 path = "profiles"
@@ -150,7 +150,7 @@ lint = ["default"]
 
 [[profiles]]
 name = "python"
-digest = "72b39c451656b80a23228076e31dbf4110d797dae04f14f31a095b6b8c706581"
+digest = "e9a21ce833ad6e4438f6b9178f3742cde9e7937e6899c2735903d018d74e9e63"
 
 [profiles.source]
 path = "profiles"
@@ -172,7 +172,7 @@ lint = ["default"]
 
 [[profiles]]
 name = "shell"
-digest = "1c5096572121f2c6f701d2447286eed65623592fd977d8670b4f7e684e72c72c"
+digest = "a22cb9b9e033b208e8756bd9ec666bf58e8a672430c6c0b93d589d74bad3641b"
 
 [profiles.source]
 path = "profiles"
@@ -182,7 +182,7 @@ lint = ["default"]
 
 [[profiles]]
 name = "github-workflow-lint"
-digest = "87401a21b27ccd7a988d0dccdc2c18e8947161b89104fb6ec32b869d36bf7466"
+digest = "d33aab48d5bc02273663577894fe8ac10c07a2e98ca897b180ee7fb6c76bd452"
 
 [profiles.source]
 path = "profiles"
@@ -201,7 +201,7 @@ path = "profiles"
 
 [[profiles]]
 name = "github-release"
-digest = "f0f0920c90ca276290f4622808736aba01ed5195a99020e1208da43d1667bd2b"
+digest = "67e4fb6b5bb1426b97eba91212e580cefc896a89de5b3ca52af53ab68bb2bb97"
 
 [profiles.source]
 path = "profiles"
@@ -211,7 +211,7 @@ agents = ["target"]
 
 [[profiles]]
 name = "devset"
-digest = "df355ce87f39e51efefd62f1e03bcfce88d122cae1f4992ba2b0753516378cb7"
+digest = "3c6950c1ace13cdcff97cb99889fb5a5f720e38c8da010158190ea40552eebdf"
 
 [profiles.source]
 path = "profiles"
@@ -228,7 +228,7 @@ path = "profiles"
 
 [[profiles]]
 name = "devset-collection"
-digest = "ab4fd35cf58e2c32ac4cc443ecb4ab9c336801bd1daa07fa6c00c4d140c046a9"
+digest = "84a69d796cf54e20cfaff242cedf165b4eb75f6f96d7816929e0e358e02fe76e"
 
 [profiles.source]
 path = "profiles"
@@ -252,7 +252,7 @@ support = ["target"]
 
 [[profiles]]
 name = "agents"
-digest = "b9c2e9a74a87629c27113b8ba7ce456f8bb9c9990c3a0dad856a95b8b78a1995"
+digest = "00276ac0a68e4610a78008ee197c604ab1a1e0530ea84d5c71765326564e7ddb"
 
 [profiles.source]
 path = "profiles"
@@ -264,7 +264,7 @@ security = ["default"]
 
 [[profiles]]
 name = "vhs"
-digest = "f0ddc334a7a17899733bf97fe7a67da7435b6a20d046171b3d97fd79069b5667"
+digest = "2415e362d2f6172f41714274422d5cc273af4a7dd3658ca8c8dd8412fdfb485c"
 
 [profiles.source]
 path = "profiles"
