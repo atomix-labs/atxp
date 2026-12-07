@@ -1,0 +1,8 @@
+["excludes"]	[".just/**","CHANGELOG.md","**/*.min.css","**/*.min.js"]
+["includes"]	["**/*.{json,jsonc,css,js,md,yml,yaml,py}"]
+["json","array.preferSingleLine"]	true
+["json","lineWidth"]	160
+["json","object.preferSingleLine"]	true
+["json","trailingCommas"]	"never"
+["lineWidth"]	100
+["plugins"]	["https://plugins.dprint.dev/markdown-0.30.0.wasm@29cbe6e6d8d73f0ab64b53fe1b7b00c6629cc9e96ecf355093fa5201bd3e9f36","https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm@40a2fdda7040317eb1b23520f3a00769a5571eedb049c4ca9175c1b9eeba01ae","https://plugins.dprint.dev/ruff-0.12.3.wasm@e0c714f9d36b8fa4297e86ba9f8b70feb2d90419e51a13d75ff3ce3e8d775464","https://plugins.dprint.dev/json-0.27.0.wasm@35acab041a2296fcfe6b7385f8209550edb6ddbd6189ed3886898d49cd28ea46","https://plugins.dprint.dev/typescript-0.103.3.wasm@89fa4731c13e8224066a7f1692a733cff20b69694ad4950c36803a300cdf0c44","https://plugins.dprint.dev/g-plane/malva-v0.16.1.wasm@ea107342885e7a337b5da1ddf67101400e2621732556ec761f66d00208e74453"]
