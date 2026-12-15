@@ -1,35 +1,35 @@
 [[tools."github:taiki-e/cargo-hack"]]
-version = "0.6.45"
-backend = "github:taiki-e/cargo-hack"
-
-[tools."github:taiki-e/cargo-hack".options]
-asset_pattern = "cargo-hack-x86_64-unknown-linux-musl.tar.gz"
-
-[tools."github:taiki-e/cargo-hack"."platforms.linux-x64"]
-checksum = "sha256:b242dffcfd43317ac484dd2dbc3b9fc5f8a7eb3ba252af31b531503f0bad33d1"
-url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.45/cargo-hack-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/433843120"
-provenance = "github-attestations"
-
-[[tools."github:taiki-e/cargo-hack"]]
-version = "0.6.45"
+version = "0.6.48"
 backend = "github:taiki-e/cargo-hack"
 
 [tools."github:taiki-e/cargo-hack".options]
 asset_pattern = "cargo-hack-aarch64-unknown-linux-musl.tar.gz"
 
 [tools."github:taiki-e/cargo-hack"."platforms.linux-arm64"]
-checksum = "sha256:9ac71756f1da6e8798ac5afbfd222abecb95de9c10e672ed52c179b637d6444b"
-url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.45/cargo-hack-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/433843102"
+checksum = "sha256:44b7ecb2ad7aa1f7739aab072d9c3d0ced214cd8fface3e1299458ab2075fa31"
+url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.48/cargo-hack-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/856942537"
 provenance = "github-attestations"
 
 [[tools."github:taiki-e/cargo-hack"]]
-version = "0.6.45"
+version = "0.6.48"
 backend = "github:taiki-e/cargo-hack"
 
 [tools."github:taiki-e/cargo-hack"."platforms.macos-arm64"]
-checksum = "sha256:af0ab90e56aa716ae9f545a93e4338d4f36525e187d367b6519da71b60249b50"
-url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.45/cargo-hack-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/433843066"
+checksum = "sha256:32c7c9665b2af54e178ed3bb9181ad09b442db359b90b3623671d187e4598955"
+url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.48/cargo-hack-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/856941598"
+provenance = "github-attestations"
+
+[[tools."github:taiki-e/cargo-hack"]]
+version = "0.6.48"
+backend = "github:taiki-e/cargo-hack"
+
+[tools."github:taiki-e/cargo-hack".options]
+asset_pattern = "cargo-hack-x86_64-unknown-linux-musl.tar.gz"
+
+[tools."github:taiki-e/cargo-hack"."platforms.linux-x64"]
+checksum = "sha256:8d9e71d81bba44935eaa5fb057528bf8ed6883d43774b19129be28a7c80feaf5"
+url = "https://github.com/taiki-e/cargo-hack/releases/download/v0.6.48/cargo-hack-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/taiki-e/cargo-hack/releases/assets/856941940"
 provenance = "github-attestations"

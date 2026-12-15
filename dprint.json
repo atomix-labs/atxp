@@ -4,12 +4,12 @@
   "json": { "lineWidth": 160, "trailingCommas": "never", "object.preferSingleLine": true, "array.preferSingleLine": true },
   "includes": ["**/*.{json,jsonc,css,js,md,yml,yaml,py}"],
   "plugins": [
-    "https://plugins.dprint.dev/markdown-0.24.0.wasm@cf7e65674b7eb5d91f85152ae9020dc8b3e73bd7944efcbfb05df71081217764",
+    "https://plugins.dprint.dev/markdown-0.31.1.wasm@6025e8b44d529ab34bbdaa6763d817920b516106c9ec99ded2b647bf3ff87f53",
     "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm@40a2fdda7040317eb1b23520f3a00769a5571eedb049c4ca9175c1b9eeba01ae",
-    "https://plugins.dprint.dev/ruff-0.8.9.wasm@1bfe7483eb2a66361ee7d2091995462511fef3688dab3b33e586a6179f1293d1",
-    "https://plugins.dprint.dev/json-0.24.0.wasm@07316f98ceda3761d31569795d82b8a104cb078e54e46fb542c2a81728bc48f1",
-    "https://plugins.dprint.dev/typescript-0.96.1.wasm@9c52244de2c25a33addc7ddacff4443234a2dc4b5d3f34131262d1e0df35007c",
-    "https://plugins.dprint.dev/g-plane/malva-v0.16.0.wasm@1c1b31f972ef5aae052f97b6723aaf962e0175c5bbe4ba877e092512af354113"
+    "https://plugins.dprint.dev/ruff-0.12.6.wasm@c2ba7f25da870c59f50866375aa6d0bc6298b6edadb931ba0d36cfd5419075b1",
+    "https://plugins.dprint.dev/json-0.28.3.wasm@0e7f3720a7ed49349697692011eda675af1b66b199b0be83dd422de578c3e629",
+    "https://plugins.dprint.dev/typescript-0.104.1.wasm@320b81a5b2fe4af3f492432ff1fd6f83a01fd424f7e7ab36642eea6ddd1543d7",
+    "https://plugins.dprint.dev/g-plane/malva-v0.16.2.wasm@6664e89b8e1960252b4e7f1fbe3783380fbf354b35e531fd3fec47ba256c6ac8"
   ],
   "markdown": { "lineWidth": 80, "textWrap": "always", "emphasisKind": "asterisks", "strongKind": "asterisks" },
   "ruff": { "quoteStyle": "double" },
